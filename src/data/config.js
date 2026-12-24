@@ -4,7 +4,7 @@ export const site = {
   description: '收录 AI、开发、设计和效率工具，让常用网站触手可及。',
   homeUrl: '/',
   logoMark: '/assets/brand/logo-mark.svg',
-  githubUrl: 'https://github.com/zhangchunsheng/NavHub',
+  githubUrl: 'https://github.com/zhangchunsheng',
   contributeUrl: '#contribute',
 };
 

@@ -13,7 +13,7 @@ const props = defineProps({
       <div class="text-xs leading-6 text-slate-500 dark:text-slate-400">
         <p>Copyright © {{ props.footer.year }} {{ props.site.name }}</p>
         <p class="flex flex-wrap items-center justify-center gap-x-2 md:justify-start">
-          <span>Design by <a href="https://github.com/luomor-web/luomor-nav" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-700 hover:text-nav-blue dark:text-slate-200">NavHub</a></span>
+          <span>Design by <a href="https://github.com/zhangchunsheng/NavHub" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-700 hover:text-nav-blue dark:text-slate-200">NavHub</a></span>
           <span>Modify by <a :href="props.site.githubUrl" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-700 hover:text-nav-blue dark:text-slate-200">Peter</a></span>
         </p>
       </div>
