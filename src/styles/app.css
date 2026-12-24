@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+@source "../";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --color-nav-blue: #3563d9;
+  --color-nav-blue-dark: #244db8;
+  --color-nav-ink: #17243a;
+  --color-nav-muted: #65738a;
+  --color-nav-soft: #eaf0ff;
+  --color-nav-canvas: #f5f7fb;
+  --color-nav-600: #3563d9;
+  --color-nav-700: #244db8;
+  --color-nav-100: #dbe7ff;
+}
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-sans);
+  background: #f5f7fb;
+}
+
+:root.dark {
+  color-scheme: dark;
+  background: #101724;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f5f7fb;
+}
+
+html.dark body {
+  background: #101724;
+}
+
+.navhub-vue-page .page-container {
+  display: block;
+  min-height: 100vh;
+  height: auto;
+}
+
+.navhub-app {
+  min-height: 100vh;
+  color: #17243a;
+  background: #f5f7fb;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.navhub-app.dark {
+  color: #edf2f9;
+  background: #101724;
+}
+
+.navhub-app button,
+.navhub-app a,
+.navhub-app input,
+.navhub-app select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.navhub-app :focus-visible {
+  outline: 3px solid #3563d9;
+  outline-offset: 3px;
+}
+
+.navhub-app .hero-grid {
+  background-image:
+    linear-gradient(rgba(53, 99, 217, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(53, 99, 217, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(to bottom, black, transparent 92%);
+}
+
+.navhub-app.dark .hero-grid {
+  background-image:
+    linear-gradient(rgba(141, 169, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(141, 169, 255, 0.055) 1px, transparent 1px);
+}
+
+.navhub-app .search-shadow {
+  box-shadow: 0 18px 50px rgba(36, 55, 86, 0.09), 0 2px 8px rgba(36, 55, 86, 0.04);
+}
+
+.navhub-app.dark .search-shadow {
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.22);
+}
+
+.navhub-app .card-shadow {
+  box-shadow: 0 8px 24px rgba(36, 55, 86, 0.07);
+}
+
+.navhub-app .thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+/* WordPress detail content and server-rendered comments. */
+.navhub-app .site-content {
+  color: #405069;
+  font-size: 15px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.navhub-app .site-content > :first-child { margin-top: 0; }
+.navhub-app .site-content > :last-child { margin-bottom: 0; }
+.navhub-app .site-content p,
+.navhub-app .site-content ul,
+.navhub-app .site-content ol { margin: 1em 0; }
+.navhub-app .site-content h2,
+.navhub-app .site-content h3,
+.navhub-app .site-content h4 {
+  margin: 1.8em 0 0.7em;
+  color: #17243a;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.navhub-app .site-content h2 { font-size: 22px; }
+.navhub-app .site-content h3 { font-size: 19px; }
+.navhub-app .site-content h4 { font-size: 16px; }
+.navhub-app .site-content a { color: #3563d9; text-decoration: underline; text-underline-offset: 3px; }
+.navhub-app .site-content img { max-width: 100%; height: auto; border-radius: 12px; }
+.navhub-app .site-content ul,
+.navhub-app .site-content ol { padding-left: 1.5em; }
+.navhub-app .site-content ul { list-style: disc; }
+.navhub-app .site-content ol { list-style: decimal; }
+.navhub-app .site-content blockquote {
+  margin: 1.5em 0;
+  padding: 12px 18px;
+  border-left: 3px solid #3563d9;
+  background: #f0f6fc;
+  border-radius: 0 10px 10px 0;
+}
+.navhub-app .site-content pre {
+  margin: 1.5em 0;
+  padding: 16px;
+  overflow-x: auto;
+  color: #e2e8f0;
+  background: #0f172a;
+  border-radius: 12px;
+}
+.navhub-app .site-content code { padding: 2px 5px; background: #eef2f7; border-radius: 5px; }
+.navhub-app .site-content pre code { padding: 0; background: transparent; }
+.navhub-app .site-content table { width: 100%; margin: 1.5em 0; border-collapse: collapse; }
+.navhub-app .site-content th,
+.navhub-app .site-content td { padding: 10px 12px; border: 1px solid #e2e8f0; text-align: left; }
+.navhub-app .nh-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+.navhub-app .nh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 9px 18px;
+  color: #ffffff;
+  background: #3563d9;
+  border: 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.navhub-app .nh-button:hover { background: #244db8; }
+.navhub-app.dark .site-content { color: #b6c1d2; }
+.navhub-app.dark .site-content h2,
+.navhub-app.dark .site-content h3,
+.navhub-app.dark .site-content h4 { color: #edf2f9; }
+.navhub-app.dark .site-content a { color: #9db5ff; }
+.navhub-app.dark .site-content blockquote { background: #1b2a44; }
+.navhub-app.dark .site-content code { background: #293549; }
+.navhub-app.dark .site-content pre code { background: transparent; }
+.navhub-app.dark .site-content th,
+.navhub-app.dark .site-content td { border-color: #334155; }
+.navhub-app.dark .nh-panel { background: #111c2c; border-color: #293549; }
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .navhub-app *,
+  .navhub-app *::before,
+  .navhub-app *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

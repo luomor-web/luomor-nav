@@ -1,0 +1,514 @@
+[
+  {
+    "name": "AI聊天助手",
+    "slug": "ai-chat",
+    "icon": "fa fa-comments",
+    "order": 100,
+    "sites": [
+      {
+        "title": "ChatGPT",
+        "url": "https://chatgpt.com/",
+        "description": "对话、写作、编程与多模态任务助手",
+        "source": "https://ai-bot.cn/sites/30.html",
+        "order": 100
+      },
+      {
+        "title": "Claude",
+        "url": "https://claude.ai/",
+        "description": "擅长长文本分析、写作与编程的 AI 助手",
+        "source": "https://ai-bot.cn/sites/460.html",
+        "order": 90
+      },
+      {
+        "title": "Gemini",
+        "url": "https://gemini.google.com/",
+        "description": "Google 的多模态模型与智能助手",
+        "source": "https://ai-bot.cn/sites/736.html",
+        "order": 80
+      },
+      {
+        "title": "DeepSeek",
+        "url": "https://chat.deepseek.com/",
+        "description": "支持深度思考与联网应用的国产 AI 助手",
+        "source": "https://ai-bot.cn/sites/54501.html",
+        "order": 70
+      },
+      {
+        "title": "豆包",
+        "url": "https://www.doubao.com/chat/",
+        "description": "字节跳动推出的对话与内容创作助手",
+        "source": "https://ai-bot.cn/sites/4189.html",
+        "order": 60
+      },
+      {
+        "title": "Kimi智能助手",
+        "url": "https://www.kimi.com/",
+        "description": "面向长文档阅读、搜索和办公的 AI 助手",
+        "source": "https://ai-bot.cn/sites/53747.html",
+        "order": 50
+      },
+      {
+        "title": "腾讯元宝",
+        "url": "https://yuanbao.tencent.com/",
+        "description": "连接腾讯生态的 AI 搜索与办公助手",
+        "source": "https://ai-bot.cn/sites/12946.html",
+        "order": 40
+      },
+      {
+        "title": "智谱清言",
+        "url": "https://chatglm.cn/",
+        "description": "智谱推出的通用对话与智能体平台",
+        "source": "https://ai-bot.cn/sites/2005.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI写作工具",
+    "slug": "ai-writing",
+    "icon": "fa fa-pencil",
+    "order": 95,
+    "sites": [
+      {
+        "title": "笔灵AI写作",
+        "url": "https://ibiling.cn/",
+        "description": "覆盖论文、公文和营销文案的写作模板库",
+        "source": "https://ibiling.cn/?from=ai-bot",
+        "order": 100
+      },
+      {
+        "title": "光速写作",
+        "url": "https://www.guangsuxie.com/static/college-write-web/home",
+        "description": "面向学习与办公场景的中英文写作助手",
+        "source": "https://ai-bot.cn/sites/7244.html",
+        "order": 90
+      },
+      {
+        "title": "小鱼AI写作",
+        "url": "https://www.xiaoyuxiezuo.com/",
+        "description": "提供多类模板的内容生成与改写工具",
+        "source": "https://ai-bot.cn/sites/18646.html",
+        "order": 80
+      },
+      {
+        "title": "新华妙笔",
+        "url": "https://miaobi.xinhuaskl.com/",
+        "description": "面向公文和规范文本的 AI 写作平台",
+        "source": "https://ai-bot.cn/sites/6498.html",
+        "order": 70
+      },
+      {
+        "title": "墨问",
+        "url": "https://mowen.cn/",
+        "description": "结合笔记、知识整理与 AI 创作的工具",
+        "source": "https://ai-bot.cn/sites/62793.html",
+        "order": 60
+      },
+      {
+        "title": "蛙蛙写作",
+        "url": "https://www.wawawriter.com/",
+        "description": "支持小说构思、续写和长篇内容创作",
+        "source": "https://ai-bot.cn/sites/8204.html",
+        "order": 50
+      },
+      {
+        "title": "FeelFish",
+        "url": "https://www.feelfish.com/",
+        "description": "为小说作者设计的桌面端 AI 写作软件",
+        "source": "https://ai-bot.cn/sites/66997.html",
+        "order": 40
+      },
+      {
+        "title": "马良写作",
+        "url": "https://maliangwriter.com/",
+        "description": "面向长篇小说的 Agent 写作与工作流平台",
+        "source": "https://ai-bot.cn/sites/92547.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI图像工具",
+    "slug": "ai-image",
+    "icon": "fa fa-image",
+    "order": 90,
+    "sites": [
+      {
+        "title": "Midjourney",
+        "url": "https://www.midjourney.com/",
+        "description": "通过提示词创作插画、摄影与概念图像",
+        "source": "https://ai-bot.cn/sites/56.html",
+        "order": 100
+      },
+      {
+        "title": "即梦",
+        "url": "https://jimeng.jianying.com/",
+        "description": "剪映团队推出的图像与视频创作平台",
+        "source": "https://ai-bot.cn/sites/17772.html",
+        "order": 90
+      },
+      {
+        "title": "稿定AI",
+        "url": "https://www.gaoding.art/",
+        "description": "集成绘图、抠图和电商设计的创作工具",
+        "source": "https://www.gaoding.art/utms/9f9e3162fb274b11810089a93ea547f1",
+        "order": 80
+      },
+      {
+        "title": "Civitai",
+        "url": "https://civitai.com/",
+        "description": "分享图像模型、LoRA 与作品的创作者社区",
+        "source": "https://ai-bot.cn/sites/6297.html",
+        "order": 70
+      },
+      {
+        "title": "RunningHub",
+        "url": "https://www.runninghub.cn/",
+        "description": "在云端运行 ComfyUI 工作流与图像模型",
+        "source": "https://ai-bot.cn/sites/56061.html",
+        "order": 60
+      },
+      {
+        "title": "美图设计室",
+        "url": "https://www.designkit.cn/",
+        "description": "适合电商海报、商品图与视觉营销设计",
+        "source": "https://ai-bot.cn/sites/2400.html",
+        "order": 50
+      },
+      {
+        "title": "insMind",
+        "url": "https://www.insmind.com/",
+        "description": "提供商品图生成、背景替换和图像增强",
+        "source": "https://ai-bot.cn/sites/60138.html",
+        "order": 40
+      },
+      {
+        "title": "可灵AI",
+        "url": "https://app.klingai.com/cn/",
+        "description": "支持图像生成及图生视频的创作平台",
+        "source": "https://ai-bot.cn/sites/13002.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI视频工具",
+    "slug": "ai-video",
+    "icon": "fa fa-video-camera",
+    "order": 85,
+    "sites": [
+      {
+        "title": "即梦AI",
+        "url": "https://jimeng.jianying.com/ai-tool/home/",
+        "description": "一站式图像、视频与数字人创作平台",
+        "source": "https://ai-bot.cn/sites/17772.html",
+        "order": 100
+      },
+      {
+        "title": "可灵AI",
+        "url": "https://kling.kuaishou.com/",
+        "description": "快手推出的文本与图像视频生成工具",
+        "source": "https://ai-bot.cn/sites/13186.html",
+        "order": 90
+      },
+      {
+        "title": "Pollo AI",
+        "url": "https://pollo.ai/",
+        "description": "聚合多种视频模型的在线创作平台",
+        "source": "https://ai-bot.cn/sites/70438.html",
+        "order": 80
+      },
+      {
+        "title": "Klap",
+        "url": "https://klap.app/",
+        "description": "将长视频自动剪辑为竖屏短视频",
+        "source": "https://ai-bot.cn/sites/89862.html",
+        "order": 70
+      },
+      {
+        "title": "Higgsfield",
+        "url": "https://higgsfield.ai/",
+        "description": "侧重镜头运动与视觉控制的视频生成平台",
+        "source": "https://ai-bot.cn/sites/59035.html",
+        "order": 60
+      },
+      {
+        "title": "StarCut",
+        "url": "https://starcut.art/",
+        "description": "利用 AI Agent 辅助视频剪辑与内容生产",
+        "source": "https://ai-bot.cn/sites/92480.html",
+        "order": 50
+      },
+      {
+        "title": "TapNow",
+        "url": "https://www.tapnow.ai/",
+        "description": "面向创意团队的 AI 视频生成与编辑工具",
+        "source": "https://ai-bot.cn/sites/66332.html",
+        "order": 40
+      },
+      {
+        "title": "Fotor",
+        "url": "https://www.fotor.com/",
+        "description": "集成图像处理、视频制作和设计功能",
+        "source": "https://ai-bot.cn/sites/89495.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI办公工具",
+    "slug": "ai-office",
+    "icon": "fa fa-briefcase",
+    "order": 80,
+    "sites": [
+      {
+        "title": "办公小浣熊",
+        "url": "https://xiaohuanxiong.com/work/home",
+        "description": "处理文档、数据分析和办公任务的智能体",
+        "source": "https://ai-bot.cn/sites/8516.html",
+        "order": 100
+      },
+      {
+        "title": "AiPPT",
+        "url": "https://www.aippt.cn/",
+        "description": "根据主题或文档快速生成演示文稿",
+        "source": "https://www.aippt.cn/?utm_type=Navweb&utm_source=ai-bot&utm_page=aippt&utm_plan=ppt&utm_unit=AIPPT&utm_keyword=50608",
+        "order": 90
+      },
+      {
+        "title": "博思AIPPT",
+        "url": "https://pptgo.cn/",
+        "description": "支持大纲生成、排版和在线演示的 PPT 工具",
+        "source": "https://ai-bot.cn/sites/13808.html",
+        "order": 80
+      },
+      {
+        "title": "Gamma",
+        "url": "https://gamma.app/",
+        "description": "用 AI 创建演示、文档和简易网页",
+        "source": "https://ai-bot.cn/sites/995.html",
+        "order": 70
+      },
+      {
+        "title": "Napkin",
+        "url": "https://www.napkin.ai/",
+        "description": "将文字内容转换为信息图和示意图",
+        "source": "https://ai-bot.cn/sites/16885.html",
+        "order": 60
+      },
+      {
+        "title": "Kimi PPT助手",
+        "url": "https://www.kimi.com/slides",
+        "description": "基于主题与资料生成结构化演示文稿",
+        "source": "https://ai-bot.cn/sites/57522.html",
+        "order": 50
+      },
+      {
+        "title": "夸克PPT",
+        "url": "https://ppt.quark.cn/",
+        "description": "提供 AI 大纲、模板和在线 PPT 编辑",
+        "source": "https://ai-bot.cn/sites/66082.html",
+        "order": 40
+      },
+      {
+        "title": "百度文库AI助手",
+        "url": "https://wenku.baidu.com/ndlaunch/browse/chat?fr=dist_wk_aiasis&dist_source=kfpt-WD&keyword=PPT&searchFr=1&third_id=wkds_98a21f011a37f111f0855b83_400000159",
+        "description": "结合文档资料完成总结、写作与 PPT 制作",
+        "source": "https://ai-bot.cn/sites/5037.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI编程工具",
+    "slug": "ai-programming",
+    "icon": "fa fa-code",
+    "order": 75,
+    "sites": [
+      {
+        "title": "Claude Code",
+        "url": "https://www.anthropic.com/claude-code",
+        "description": "在终端和开发工具中协助阅读与修改代码",
+        "source": "https://ai-bot.cn/sites/56948.html",
+        "order": 100
+      },
+      {
+        "title": "Codex",
+        "url": "https://openai.com/codex/",
+        "description": "OpenAI 面向软件工程任务的编程智能体",
+        "source": "https://ai-bot.cn/sites/53.html",
+        "order": 90
+      },
+      {
+        "title": "TRAE-AI编程",
+        "url": "https://www.trae.cn/",
+        "description": "提供代码补全、对话和项目级开发的 AI IDE",
+        "source": "https://ai-bot.cn/sites/65814.html",
+        "order": 80
+      },
+      {
+        "title": "OpenCode",
+        "url": "https://opencode.ai/",
+        "description": "开源的终端 AI 编程助手",
+        "source": "https://ai-bot.cn/sites/69806.html",
+        "order": 70
+      },
+      {
+        "title": "Cline",
+        "url": "https://cline.bot/",
+        "description": "可执行项目级编码任务的开源 VS Code 扩展",
+        "source": "https://ai-bot.cn/sites/83558.html",
+        "order": 60
+      },
+      {
+        "title": "CodeBuddy IDE",
+        "url": "https://www.codebuddy.ai/",
+        "description": "腾讯推出的 AI 原生开发环境",
+        "source": "https://ai-bot.cn/sites/57753.html",
+        "order": 50
+      },
+      {
+        "title": "Lovable",
+        "url": "https://lovable.dev/",
+        "description": "通过自然语言构建全栈 Web 应用",
+        "source": "https://ai-bot.cn/sites/60798.html",
+        "order": 40
+      },
+      {
+        "title": "Kiro",
+        "url": "https://kiro.dev/",
+        "description": "强调规范驱动开发流程的 AI IDE",
+        "source": "https://ai-bot.cn/sites/57086.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI音频工具",
+    "slug": "ai-audio",
+    "icon": "fa fa-music",
+    "order": 70,
+    "sites": [
+      {
+        "title": "Suno",
+        "url": "https://www.suno.com/",
+        "description": "根据歌词和风格提示生成完整歌曲",
+        "source": "https://ai-bot.cn/sites/6968.html",
+        "order": 100
+      },
+      {
+        "title": "ElevenLabs",
+        "url": "https://elevenlabs.io/",
+        "description": "提供多语言语音合成、配音和声音克隆",
+        "source": "https://ai-bot.cn/sites/4294.html",
+        "order": 90
+      },
+      {
+        "title": "MiniMax Audio",
+        "url": "https://www.minimax.io/audio",
+        "description": "支持文本转语音与多音色音频创作",
+        "source": "https://ai-bot.cn/minimax-audio/",
+        "order": 80
+      },
+      {
+        "title": "魔音工坊",
+        "url": "https://www.moyin.com/",
+        "description": "面向视频创作者的配音与音频处理平台",
+        "source": "https://ai-bot.cn/sites/1924.html",
+        "order": 70
+      },
+      {
+        "title": "海绵音乐",
+        "url": "https://www.haimian.com/",
+        "description": "使用 AI 生成旋律、歌词和歌曲",
+        "source": "https://ai-bot.cn/sites/13336.html",
+        "order": 60
+      },
+      {
+        "title": "妙响",
+        "url": "https://music.douyin.com/studio",
+        "description": "抖音推出的 AI 音乐创作工具",
+        "source": "https://ai-bot.cn/sites/86692.html",
+        "order": 50
+      },
+      {
+        "title": "讯飞听见",
+        "url": "https://www.iflyrec.com/zhuanwenzi.html",
+        "description": "提供录音转写、翻译和文字整理服务",
+        "source": "https://ai-bot.cn/sites/18898.html",
+        "order": 40
+      },
+      {
+        "title": "TurboScribe",
+        "url": "https://turboscribe.ai/",
+        "description": "将音视频快速转写为可编辑文本",
+        "source": "https://ai-bot.cn/sites/69917.html",
+        "order": 30
+      }
+    ]
+  },
+  {
+    "name": "AI搜索引擎",
+    "slug": "ai-search",
+    "icon": "fa fa-search",
+    "order": 65,
+    "sites": [
+      {
+        "title": "秘塔AI搜索",
+        "url": "https://metaso.cn/",
+        "description": "无广告干扰的 AI 检索与资料整理工具",
+        "source": "https://ai-bot.cn/sites/9499.html",
+        "order": 100
+      },
+      {
+        "title": "Perplexity",
+        "url": "https://www.perplexity.ai/",
+        "description": "结合实时网页结果和引用的 AI 答案引擎",
+        "source": "https://ai-bot.cn/sites/65226.html",
+        "order": 90
+      },
+      {
+        "title": "夸克AI",
+        "url": "https://www.quark.cn/",
+        "description": "整合搜索、网盘、文档与学习工具",
+        "source": "https://ai-bot.cn/sites/15309.html",
+        "order": 80
+      },
+      {
+        "title": "纳米AI",
+        "url": "https://www.n.cn/",
+        "description": "支持多模型与多模态检索的 AI 搜索",
+        "source": "https://ai-bot.cn/sites/62941.html",
+        "order": 70
+      },
+      {
+        "title": "360AI搜索",
+        "url": "https://so.360.com/",
+        "description": "提供网页聚合、摘要和追问的 AI 搜索",
+        "source": "https://ai-bot.cn/sites/11897.html",
+        "order": 60
+      },
+      {
+        "title": "知乎直答",
+        "url": "https://zhida.zhihu.com/",
+        "description": "结合知乎内容生成带引用的回答",
+        "source": "https://ai-bot.cn/sites/13966.html",
+        "order": 50
+      },
+      {
+        "title": "Devv",
+        "url": "https://devv.ai/zh",
+        "description": "面向开发者与技术资料检索的 AI 搜索",
+        "source": "https://ai-bot.cn/sites/7108.html",
+        "order": 40
+      },
+      {
+        "title": "Felo",
+        "url": "https://felo.ai/search",
+        "description": "支持跨语言检索和资料摘要的 AI 搜索",
+        "source": "https://ai-bot.cn/sites/18048.html",
+        "order": 30
+      }
+    ]
+  }
+]

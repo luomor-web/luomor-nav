@@ -1,47 +1,23 @@
-import { resolve } from 'path'
-import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
-import content from '@originjs/vite-plugin-content'
-import AutoImport from 'unplugin-auto-import/vite'
-import Components from 'unplugin-vue-components/vite'
-import { ElementPlusResolver } from 'unplugin-vue-components/resolvers'
-import { visualizer } from 'rollup-plugin-visualizer'
+import { defineConfig } from 'vite';
+import vue from '@vitejs/plugin-vue';
+import tailwindcss from '@tailwindcss/vite';
 
-// https://vitejs.dev/config/
 export default defineConfig({
   base: '/',
-  resolve: {
-    alias: {
-      '@': resolve(__dirname, 'src/'),
-    },
-  },
-  plugins: [
-    vue(),
-    content({
-      YAML: {
-        enable: true,
-      },
-    }),
-    AutoImport({
-      resolvers: [ElementPlusResolver()],
-      imports: [
-        {
-          '@vueuse/core': [
-            // named imports
-            'useFetch',
-          ],
-        },
-      ],
-    }),
-    Components({
-      resolvers: [ElementPlusResolver()],
-    }),
-    visualizer(),
-  ],
+  plugins: [vue(), tailwindcss()],
   server: {
+    host: '127.0.0.1',
     port: 3000,
   },
-  ssr: {
-    noExternal: ['element-plus'],
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+    rollupOptions: {
+      output: {
+        entryFileNames: 'assets/app.[hash].js',
+        chunkFileNames: 'assets/[name].[hash].js',
+        assetFileNames: 'assets/app.[hash][extname]',
+      },
+    },
   },
-})
+});
